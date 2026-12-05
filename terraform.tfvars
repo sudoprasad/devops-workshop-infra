@@ -11,3 +11,4 @@ force_delete                           = false
 lifecycle_policy                       = null
 repository_policy                      = null
 tags                                   = {}
+
